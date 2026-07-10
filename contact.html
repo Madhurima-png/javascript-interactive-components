@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - My Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 class="site-title">My Responsive Website</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <button id="theme-toggle">🌙 Dark Mode</button>
+</header>
+
+<main>
+    <section class="page-intro">
+        <h2>Contact Us</h2>
+        <p>Send a message and we’ll get back to you soon. You can also visit our location or explore our gallery below.</p>
+    </section>
+<form class="contact-form" id="contactForm">
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <textarea id="message" placeholder="Enter your message" rows="5"></textarea>
+
+    <button type="submit">Send Message</button>
+</form>
+
+<p id="errorMessage"></p>
+
+    <h3>Our Location</h3>
+    <iframe
+        class="map-frame"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3877.5661666447013!2d79.28719237406196!3d13.623287800257968!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb2b511cbefcaf3%3A0x4eb0b29e1d33b522!2sMohan%20Babu%20University!5e0!3m2!1sen!2sin!4v1782322064437!5m2!1sen!2sin"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="strict-origin-hen-cross-origin">
+    </iframe>
+
+    <h3>Image Gallery</h3>
+    <div class="gallery">
+        <img src="images/123-min.webp" alt="Campus building">
+        <img src="images/OIP (3).jpg"alt="Team workspace">
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2026 My Website</p>
+</footer>
+<button id="backToTop">⬆️</button>
+<script src="script.js"></script>
+
+</body>
+</html>
